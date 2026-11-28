@@ -368,9 +368,16 @@ a:focus-visible { outline: 3px solid var(--color-action); outline-offset: 4px; }
 .editorial-section__title { font-size: clamp(var(--font-size-h2-compact), 3vw, var(--font-size-h2)); }
 .editorial-section__content > .text { font-size: var(--font-size-small); }
 .editorial-section__link { justify-self: end; margin-top: var(--spacing-md); }
-.editorial-copy-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--grid-gap); margin-top: var(--spacing-lg); }
-.editorial-copy { display: grid; align-content: start; gap: var(--spacing-sm); padding: var(--spacing-md); background: var(--color-card); border-radius: var(--radius-card); scroll-margin-top: var(--spacing-md); }
+.editorial-copy-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--spacing-lg) var(--grid-gap); margin-top: var(--spacing-lg); }
+/* Bloques sin fondo para mantener una lectura limpia sobre el fondo general */
+.editorial-copy { display: grid; align-content: start; gap: var(--spacing-sm); padding-block: var(--spacing-xs); background: transparent; scroll-margin-top: var(--spacing-md); }
 .editorial-copy__title { font-size: var(--font-size-h3); }
+.conservation-link { color: var(--color-action); text-decoration: underline; }
+.conservation-list { display: grid; gap: var(--spacing-xs); margin: 0; padding-left: 1.25rem; font-size: var(--font-size-small); }
+.conservation-list li::marker { color: var(--color-action); }
+.educational-resource { display: flex; align-items: center; gap: var(--spacing-sm); }
+.educational-resource__badge { display: grid; place-items: center; flex: 0 0 2.5rem; width: 2.5rem; aspect-ratio: 1; border-radius: 50%; background: var(--color-action); }
+.educational-resource__icon { width: 1.25rem; height: 1.25rem; object-fit: contain; }
 .project-status { margin-top: var(--spacing-lg); padding: var(--spacing-md); border-left: 4px solid var(--color-action); background: var(--color-card); }
 
 /* Proyecto y participación */
