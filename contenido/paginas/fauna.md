@@ -26,12 +26,14 @@ Fuente: `biodiversidad-fauna.html`.
 
 Orden de aparición en el HTML:
 
-1. [Colibrí](../biodiversidad/fauna/colibri.md)
-2. [Especie en preparación](../biodiversidad/fauna/especie-en-preparacion.md)
-3. [Flamenco](../biodiversidad/fauna/flamenco.md)
-4. [Garza](../biodiversidad/fauna/garza.md)
-5. [Lechuza](../biodiversidad/fauna/lechuza.md)
-6. [Tucu-tucu](../biodiversidad/fauna/tucu-tucu.md)
+Estado inicial: `Se muestran 6 fichas.`
+
+1. [Carpincho](../biodiversidad/fauna/carpincho.md) — `data-search-terms="carpincho"` — `img/carpincho.png` — alt: `Carpincho en un entorno natural de ribera`
+2. [Colibrí](../biodiversidad/fauna/colibri.md) — `data-search-terms="colibri"` — `img/colibri.png` — alt: `Colibrí en vuelo alimentándose de una flor`
+3. [Flamenco](../biodiversidad/fauna/flamenco.md) — `data-search-terms="flamenco"` — `img/flamenco.png` — alt: `Flamenco en aguas poco profundas con las alas extendidas`
+4. [Garza](../biodiversidad/fauna/garza.md) — `data-search-terms="garza"` — `img/garza.png` — alt: `Garza blanca en un ambiente acuático calmo`
+5. [Lechuza](../biodiversidad/fauna/lechuza.md) — `data-search-terms="lechuza"` — `img/lechuza.png` — alt: `Lechuza entre pastos naturales`
+6. [Tucu-tucu](../biodiversidad/fauna/tucu-tucu.md) — `data-search-terms="tucu-tucu"` — `img/tucu-tucu.png` — alt: `Tucu-tucu asomándose sobre un montículo de arena y vegetación`
 
 ## Botón final
 

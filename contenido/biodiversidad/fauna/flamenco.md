@@ -4,9 +4,10 @@ Fuente: `biodiversidad-fauna.html`, ficha de fauna.
 
 ## Tarjeta
 
-- Nombre: `Flamenco`
+- Nombre visible: `Flamenco`
+- `data-search-terms`: `flamenco`
 - Imagen: `img/flamenco.png`
-- Texto alternativo en el catálogo: `Flamenco caminando con las alas desplegadas en aguas poco profundas`
+- Texto alternativo en el catálogo: `Flamenco en aguas poco profundas con las alas extendidas`
 
 ### Tarjeta aleatoria de Inicio
 
@@ -17,10 +18,10 @@ Fuente: `biodiversidad-fauna.html`, ficha de fauna.
 ## Ficha emergente
 
 - Tipo: `Ave`
-- Hábitat: `Ambientes costeros y lagunas.`
-- Comportamiento: `Lorem ipsum dolor sit amet.`
-- Actividad: `Lorem ipsum dolor sit amet.`
-- Descripción: `Ave acuática que puede observarse en ambientes costeros y lagunas. Lorem ipsum dolor sit amet, consectetur adipiscing elit.`
+- Hábitat: `Lagunas costeras, albúferas y aguas someras.`
+- Comportamiento: `Gregario y de hábitos vadeadores; filtra el agua y el barro con su pico curvo para obtener pequeños invertebrados.`
+- Actividad: `Diurno y crepuscular.`
+- Descripción: `Ave acuática de patas y cuello largos que habita espejos de agua poco profundos, salobres o dulces, donde busca alimento y descanso.`
 - Cuidados y observación:
-  - `No hacer ruidos fuertes`
-  - `Mantener distancia`
+  - `No espantar a las bandadas`
+  - `Respetar las zonas de descanso`

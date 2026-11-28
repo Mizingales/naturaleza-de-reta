@@ -4,9 +4,10 @@ Fuente: `biodiversidad-fauna.html`, ficha de fauna.
 
 ## Tarjeta
 
-- Nombre: `Garza`
+- Nombre visible: `Garza`
+- `data-search-terms`: `garza`
 - Imagen: `img/garza.png`
-- Texto alternativo en el catálogo: `Garza blanca de pie en agua calma`
+- Texto alternativo en el catálogo: `Garza blanca en un ambiente acuático calmo`
 
 ### Tarjeta aleatoria de Inicio
 
@@ -17,10 +18,10 @@ Fuente: `biodiversidad-fauna.html`, ficha de fauna.
 ## Ficha emergente
 
 - Tipo: `Ave`
-- Hábitat: `Humedales y orillas.`
-- Comportamiento: `Lorem ipsum dolor sit amet.`
-- Actividad: `Lorem ipsum dolor sit amet.`
-- Descripción: `Ave asociada a humedales y orillas, donde busca peces y pequeños animales. Lorem ipsum dolor sit amet, consectetur adipiscing elit.`
+- Hábitat: `Humedales, lagunas, albúferas y orillas de cursos de agua.`
+- Comportamiento: `Paciente al acecho; permanece quieta en el agua o camina lentamente antes de capturar presas con un movimiento rápido del pico.`
+- Actividad: `Diurna y crepuscular.`
+- Descripción: `Ave zancuda asociada a ambientes acuáticos y orillas, donde se alimenta de peces, anfibios e invertebrados.`
 - Cuidados y observación:
-  - `No hacer ruidos fuertes`
-  - `Mantener distancia`
+  - `Observar a distancia`
+  - `No alterar las orillas`

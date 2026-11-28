@@ -4,9 +4,10 @@ Fuente: `biodiversidad-fauna.html`, ficha de fauna.
 
 ## Tarjeta
 
-- Nombre: `Tucu-tucu`
+- Nombre visible: `Tucu-tucu`
+- `data-search-terms`: `tucu-tucu`
 - Imagen: `img/tucu-tucu.png`
-- Texto alternativo en el catálogo: `Tucu-tucu asomándose desde un montículo de tierra`
+- Texto alternativo en el catálogo: `Tucu-tucu asomándose sobre un montículo de arena y vegetación`
 
 ### Tarjeta aleatoria de Inicio
 
@@ -17,10 +18,10 @@ Fuente: `biodiversidad-fauna.html`, ficha de fauna.
 ## Ficha emergente
 
 - Tipo: `Mamífero`
-- Hábitat: `Suelos arenosos.`
-- Comportamiento: `Lorem ipsum dolor sit amet.`
-- Actividad: `Lorem ipsum dolor sit amet.`
-- Descripción: `Pequeño mamífero subterráneo adaptado a los suelos arenosos. Lorem ipsum dolor sit amet, consectetur adipiscing elit.`
+- Hábitat: `Médanos costeros y suelos arenosos con vegetación.`
+- Comportamiento: `Cavador y de vida principalmente subterránea; excava galerías y se alimenta de raíces, tallos y partes vegetales.`
+- Actividad: `Principalmente subterránea, con asomos breves.`
+- Descripción: `Pequeño roedor adaptado a los suelos arenosos de la costa, cuyas galerías ayudan a airear y dinamizar el terreno dunar.`
 - Cuidados y observación:
-  - `No hacer ruidos fuertes`
-  - `Mantener distancia`
+  - `No circular con vehículos sobre médanos`
+  - `No excavar ni pisar galerías`

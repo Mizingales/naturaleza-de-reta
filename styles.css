@@ -242,7 +242,7 @@ a:focus-visible { outline: 3px solid var(--color-action); outline-offset: 4px; }
 .card--species .card__description, .card--species .card__read-more { display: none; }
 .card--species:hover .card__description, .card--species:focus-visible .card__description, .card--species:has(:focus-visible) .card__description,
 .card--species:hover .card__read-more, .card--species:focus-visible .card__read-more, .card--species:has(:focus-visible) .card__read-more { display: block; }
-.card--species:hover .card__detail, .card--species:focus-visible .card__detail, .card--species:has(:focus-visible) .card__detail { max-height: 20rem; margin-block-start: var(--spacing-sm); opacity: 1; visibility: visible; }
+.card--species:hover .card__detail, .card--species:focus-visible .card__detail, .card--species:has(:focus-visible) .card__detail { max-height: 45rem; margin-block-start: var(--spacing-sm); opacity: 1; visibility: visible; }
 .card__image--placeholder { background: var(--color-secondary); }
 
 /* Páginas internas */

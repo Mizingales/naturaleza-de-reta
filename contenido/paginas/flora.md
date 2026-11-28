@@ -26,12 +26,14 @@ Fuente: `biodiversidad-flora.html`.
 
 Orden de aparición en el HTML:
 
-1. [Especie de flora 1](../biodiversidad/flora/especie-vegetal-1.md)
-2. [Especie de flora 2](../biodiversidad/flora/especie-vegetal-2.md)
-3. [Especie de flora 3](../biodiversidad/flora/especie-vegetal-3.md)
-4. [Especie de flora 4](../biodiversidad/flora/especie-vegetal-4.md)
-5. [Especie de flora 5](../biodiversidad/flora/especie-vegetal-5.md)
-6. [Especie de flora 6](../biodiversidad/flora/especie-vegetal-6.md)
+Estado inicial: `Se muestran 6 fichas.`
+
+1. [Cortaderas](../biodiversidad/flora/cortaderas.md) — `data-search-terms="cortaderas cortadera"` — `img/cortadera.png` — alt: `Mata de cortadera con inflorescencias plumosas`
+2. [Don Diego de la noche](../biodiversidad/flora/don-diego-de-la-noche.md) — `data-search-terms="don-diego-de-la-noche don diego"` — `img/don-diego-de-la-noche.png` — alt: `Flor amarilla de Don Diego de la noche en un entorno natural`
+3. [Glandularia tenera](../biodiversidad/flora/glandularia-tenera.md) — `data-search-terms="glandularia-tenera glandularia"` — `img/glandularia-tenera.png` — alt: `Flor violeta de Glandularia tenera en detalle`
+4. [Margarita de campo](../biodiversidad/flora/margarita-de-campo.md) — `data-search-terms="margarita-de-campo margarita"` — `img/margarita-de-campo.png` — alt: `Flores amarillas de margarita de campo en un entorno abierto`
+5. [Redondita de agua](../biodiversidad/flora/redondita-de-agua.md) — `data-search-terms="redondita-de-agua redondita"` — `img/Redondita-de-agua.png` — alt: `Hojas redondeadas de redondita de agua sobre suelo húmedo`
+6. [Uña de gato](../biodiversidad/flora/una-de-gato.md) — `data-search-terms="una-de-gato una de gato uña de gato"` — `img/una-de-gato.png` — alt: `Flores rosadas de uña de gato en un ambiente arenoso`
 
 ## Botón final
 
