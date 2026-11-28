@@ -6,6 +6,7 @@ const speciesCards = Array.from(document.querySelectorAll("[data-species-card]")
 const dialog = document.querySelector("#species-dialog");
 const dialogPanel = dialog.querySelector(".species-dialog__panel");
 const closeButton = dialog.querySelector(".species-dialog__close");
+const modalTraitLabel = dialog.querySelector("#species-modal-trait-label");
 const modalImage = dialog.querySelector("#species-modal-image");
 const modalImagePlaceholder = dialog.querySelector("#species-modal-image-placeholder");
 const modalTips = dialog.querySelector("#species-modal-tips");
@@ -63,10 +64,17 @@ const closeSpeciesDialog = (restoreFocus) => {
 
 const openSpeciesDialog = (card) => {
   activeCard = card;
+  const hasGrowth = Boolean(card.dataset.growth);
+
   dialog.querySelector("#species-dialog-title").textContent = card.dataset.name;
   dialog.querySelector("#species-modal-type").textContent = card.dataset.type;
   dialog.querySelector("#species-modal-habitat").textContent = card.dataset.habitat;
-  dialog.querySelector("#species-modal-behavior").textContent = card.dataset.behavior;
+
+  if (modalTraitLabel) {
+    modalTraitLabel.textContent = hasGrowth ? "Crecimiento" : "Comportamiento";
+  }
+
+  dialog.querySelector("#species-modal-behavior").textContent = card.dataset.growth || card.dataset.behavior || "";
   dialog.querySelector("#species-modal-activity").textContent = card.dataset.activity;
   dialog.querySelector("#species-dialog-description").textContent = card.dataset.description;
 
