@@ -285,6 +285,7 @@ a:focus-visible { outline: 3px solid var(--color-action); outline-offset: 4px; }
 .environment-detail__action { display: flex; justify-content: end; width: min(100%, var(--content-max)); margin: var(--spacing-lg) auto var(--spacing-xl); padding-inline: var(--page-gutter); }
 .detail-entry { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); align-items: center; gap: var(--spacing-lg); padding-block: var(--spacing-lg); border-top: 1px solid var(--color-secondary); scroll-margin-top: var(--spacing-md); }
 .detail-entry:first-child { border-top: 0; }
+.subpage-content > .detail-entry:first-child { padding-block-start: 0; }
 .detail-entry__image { grid-column: span 5; aspect-ratio: 1.6 / 1; border-radius: var(--radius-card); }
 .detail-entry__content { grid-column: span 7; display: grid; justify-items: start; gap: var(--spacing-sm); }
 .detail-entry__title { font-size: clamp(var(--font-size-detail-title-min), 3vw, var(--font-size-h2)); }
