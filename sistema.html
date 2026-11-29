@@ -37,7 +37,7 @@
   </header>
 
   <main id="contenido-principal" class="subpage">
-    <section class="subpage-hero" aria-labelledby="page-title">
+    <section class="subpage-hero system-hero" aria-labelledby="page-title">
       <div class="subpage-hero__content">
         <h1 class="heading subpage-hero__title" id="page-title">Sistema de diseño</h1>
         <p class="text subpage-hero__description">Las decisiones, variables y componentes que dan forma a Naturaleza de Reta.</p>
@@ -111,15 +111,28 @@
         <p class="text">La clasificación toma como referencia Atomic Design: los elementos básicos se combinan en componentes y estructuras reutilizables. Los ejemplos muestran clases utilizadas en el sitio.</p>
         <article class="system-doc__group" aria-labelledby="atomos">
           <h3 class="heading system-doc__subtitle" id="atomos">Átomos</h3>
-          <p class="text">Elementos básicos: botones <code>.button</code>, <code>.button--primary</code>, <code>.button--light</code>, <code>.button--accent</code> y <code>.button--outline</code>; tipografía <code>.heading</code> y <code>.text</code>; imágenes, enlaces, iconos y navegación con <code>.image</code>, <code>.link</code>, <code>.icon</code> y <code>.nav-item</code>.</p>
+          <ul class="system-doc__list">
+            <li>Botones: <code>.button</code>, <code>.button--primary</code>, <code>.button--light</code>, <code>.button--accent</code> y <code>.button--outline</code>.</li>
+            <li>Tipografía: <code>.heading</code> y <code>.text</code>.</li>
+            <li>Imágenes y enlaces: <code>.image</code> y <code>.link</code>.</li>
+            <li>Iconos y navegación: <code>.icon</code> y <code>.nav-item</code>.</li>
+          </ul>
           <div class="system-examples">
             <a class="button button--primary" href="proyecto.html">Conocé el proyecto <span aria-hidden="true">→</span></a>
             <a class="link system-examples__link" href="ambientes.html">Explorá los ambientes</a>
+            <span class="icon system-examples__icon" role="img" tabindex="0" aria-label="Ejemplo de ícono PDF">
+              <img src="img/icons/pdf-icon.png" alt="">
+            </span>
           </div>
         </article>
         <article class="system-doc__group" aria-labelledby="moleculas">
           <h3 class="heading system-doc__subtitle" id="moleculas">Moléculas</h3>
-          <p class="text">Agrupaciones funcionales: la marca <code>.brand</code> y <code>.brand__logo</code>; el contenido de tarjetas <code>.card__content</code>, <code>.card__image</code>, <code>.card__body</code>, <code>.card__title</code> y <code>.card__description</code>; los buscadores <code>.environment-search__field</code>, <code>.environment-search__input</code>, <code>.species-search</code> y <code>.species-search__input</code>; y los conjuntos <code>.environment-destination</code> y <code>.project__actions</code>.</p>
+          <ul class="system-doc__list">
+            <li>Identidad de marca en cabecera y pie: <code>.brand</code> y <code>.brand__logo</code>.</li>
+            <li>Contenido de tarjetas: <code>.card__content</code>, <code>.card__image</code>, <code>.card__body</code>, <code>.card__title</code> y <code>.card__description</code>.</li>
+            <li>Buscadores: <code>.environment-search__field</code>, <code>.environment-search__input</code>, <code>.species-search</code> y <code>.species-search__input</code>.</li>
+            <li>Conjuntos: <code>.environment-destination</code> y <code>.project__actions</code>.</li>
+          </ul>
           <div class="system-examples__card">
             <div class="card card--environment">
               <a class="card__link" href="ambiente-albufera.html">
@@ -138,8 +151,17 @@
         </article>
         <article class="system-doc__group" aria-labelledby="organismos">
           <h3 class="heading system-doc__subtitle" id="organismos">Organismos</h3>
-          <p class="text">Estructuras completas: el encabezado <code>.site-header</code>, <code>.site-nav</code> y <code>.menu-toggle</code>; la portada <code>.hero</code>, <code>.hero__content</code>, <code>.hero__title</code> y <code>.hero__description</code>; las secciones y grillas <code>.section</code>, <code>.environment-grid</code> y <code>.species-grid</code>; y las tarjetas <code>.card--environment</code> y <code>.card--species</code>.</p>
-          <p class="text">También integran el sistema la ficha <code>.species-dialog</code>, <code>.species-dialog__panel</code>, <code>.species-dialog__title</code>, <code>.species-dialog__image</code> y <code>.species-dialog__description</code>; los bloques <code>.editorial-section</code>, <code>.editorial-section__grid</code> y <code>.editorial-section__content</code>; participación con <code>.project</code>, <code>.project__panel</code> y <code>.project__content</code>; y el pie <code>.site-footer</code>, <code>.site-footer__inner</code>, <code>.footer-nav</code> y <code>.footer-social</code>. El encabezado y el pie de esta página son ejemplos en uso.</p>
+          <ul class="system-doc__list">
+            <li>Encabezado y navegación: <code>.site-header</code>, <code>.site-nav</code> y <code>.menu-toggle</code>.</li>
+            <li>Portada: <code>.hero</code>, <code>.hero__content</code>, <code>.hero__title</code> y <code>.hero__description</code>.</li>
+            <li>Secciones y grillas: <code>.section</code>, <code>.environment-grid</code> y <code>.species-grid</code>.</li>
+            <li>Tarjetas: <code>.card--environment</code> y <code>.card--species</code>.</li>
+            <li>Ficha de especie: <code>.species-dialog</code>, <code>.species-dialog__panel</code>, <code>.species-dialog__title</code>, <code>.species-dialog__image</code> y <code>.species-dialog__description</code>.</li>
+            <li>Bloques editoriales: <code>.editorial-section</code>, <code>.editorial-section__grid</code> y <code>.editorial-section__content</code>.</li>
+            <li>Participación: <code>.project</code>, <code>.project__panel</code> y <code>.project__content</code>.</li>
+            <li>Pie de página: <code>.site-footer</code>, <code>.site-footer__inner</code>, <code>.footer-nav</code> y <code>.footer-social</code>.</li>
+          </ul>
+          <p class="text">El encabezado y el pie de esta página son ejemplos en uso.</p>
           <a class="button button--outline" href="index.html#ambientes">Ver la grilla de ambientes <span aria-hidden="true">→</span></a>
         </article>
       </section>
