@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Documentación del sistema de diseño de Naturaleza de Reta.">
+  <title>Sistema de diseño | Naturaleza de Reta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/x-icon" href="img/favicon.ico" sizes="48x48">
+  <link rel="stylesheet" href="styles.css">
+  <script src="navigation.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+  <header class="site-header site-header--inner">
+    <div class="site-header__inner">
+      <a class="brand" href="index.html#inicio" aria-label="Naturaleza de Reta, inicio">
+        <img class="brand__logo" src="img/naturaleza-de-reta-logo-blanco.svg" alt="">
+      </a>
+      <button class="menu-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false" aria-label="Abrir menú principal" hidden>
+        <span class="menu-toggle__line" aria-hidden="true"></span>
+        <span class="menu-toggle__line" aria-hidden="true"></span>
+        <span class="menu-toggle__line" aria-hidden="true"></span>
+      </button>
+      <nav class="site-nav" id="primary-navigation" aria-label="Navegación principal">
+        <a class="nav-item" href="index.html#inicio">Inicio</a>
+        <a class="nav-item" href="ambientes.html">Ambientes</a>
+        <a class="nav-item" href="biodiversidad.html">Biodiversidad</a>
+        <a class="nav-item" href="conservacion.html">Conservación</a>
+        <a class="nav-item" href="proyecto.html">El proyecto</a>
+        <a class="nav-item" href="sistema.html" aria-current="page">Sistema</a>
+        <a class="button button--light" href="sumate.html">Sumate</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal" class="subpage">
+    <section class="subpage-hero" aria-labelledby="page-title">
+      <div class="subpage-hero__content">
+        <h1 class="heading subpage-hero__title" id="page-title">Sistema de diseño</h1>
+        <p class="text subpage-hero__description">Las decisiones, variables y componentes que dan forma a Naturaleza de Reta.</p>
+      </div>
+    </section>
+
+    <div class="subpage-content system-doc">
+      <section class="system-doc__section" aria-labelledby="caso">
+        <h2 class="heading system-doc__title" id="caso">A. Descripción del caso</h2>
+        <p class="text">Naturaleza de Reta es un proyecto digital orientado a la difusión y conservación de los ambientes naturales y la biodiversidad de Reta, localidad costera del partido de Tres Arroyos, provincia de Buenos Aires. El sitio acerca información sobre sus ambientes, especies y problemáticas de conservación, y busca fomentar el conocimiento y la participación de la comunidad.</p>
+        <p class="text">Está dirigido a habitantes de Reta, visitantes, turistas y personas interesadas en conocer su patrimonio natural. La interfaz busca facilitar el acceso a los contenidos, despertar interés y promover conductas responsables para su preservación, mediante una identidad editorial y naturalista que combina fotografía, jerarquías tipográficas, componentes reutilizables y navegación organizada.</p>
+      </section>
+
+      <section class="system-doc__section" aria-labelledby="referencia">
+        <h2 class="heading system-doc__title" id="referencia">B. Análisis de referencia</h2>
+        <p class="text">Para el TP#2 de Deconstrucción se tomó como referencia la página de inicio de la NASA (<a class="link system-examples__link" href="https://www.nasa.gov/">nasa.gov</a>). El análisis abordó la organización de componentes mediante Atomic Design, la jerarquía visual, las imágenes, la distribución de contenidos y la reutilización de estructuras.</p>
+        <p class="text">Se retomaron el uso de imágenes de alto impacto, los accesos atractivos a las secciones desde Inicio, el contraste de los botones y la composición mediante bloques diferenciados y elementos reutilizables. Estos criterios se adaptaron a la identidad editorial y naturalista de Naturaleza de Reta, como punto de partida para organizar contenidos y navegación, no como modelo visual para copiar literalmente.</p>
+      </section>
+
+      <section class="system-doc__section" aria-labelledby="variables">
+        <h2 class="heading system-doc__title" id="variables">C. Variables del sistema</h2>
+        <article class="system-doc__group" aria-labelledby="colores">
+          <h3 class="heading system-doc__subtitle" id="colores">Colores</h3>
+          <p class="text">Las propiedades personalizadas de <code>:root</code> centralizan los valores visuales y favorecen la consistencia. Las muestras utilizan directamente los colores principales del sistema.</p>
+          <ul class="system-colors">
+            <li><span class="system-colors__swatch" style="--swatch: var(--color-action)"></span><code>--color-action</code><span>#284B3C</span></li>
+            <li><span class="system-colors__swatch" style="--swatch: var(--color-secondary)"></span><code>--color-secondary</code><span>#A1BB94</span></li>
+            <li><span class="system-colors__swatch" style="--swatch: var(--color-card)"></span><code>--color-card</code><span>#EADFC3</span></li>
+            <li><span class="system-colors__swatch" style="--swatch: var(--color-background)"></span><code>--color-background</code><span>#F7F6F0</span></li>
+            <li><span class="system-colors__swatch" style="--swatch: var(--color-text)"></span><code>--color-text</code><span>#26312B</span></li>
+            <li><span class="system-colors__swatch" style="--swatch: var(--color-support)"></span><code>--color-support</code><span>#A5BDC2</span></li>
+            <li><span class="system-colors__swatch" style="--swatch: var(--color-accent)"></span><code>--color-accent</code><span>#B56A3B</span></li>
+            <li><span class="system-colors__swatch" style="--swatch: var(--color-accent-dark)"></span><code>--color-accent-dark</code><span>#945028</span></li>
+            <li><span class="system-colors__swatch" style="--swatch: var(--color-white)"></span><code>--color-white</code><span>#FFFFFF</span></li>
+          </ul>
+          <p class="text">El sistema también define valores para superposiciones, sombras, bordes redondeados y transiciones.</p>
+        </article>
+        <article class="system-doc__group" aria-labelledby="tipografia">
+          <h3 class="heading system-doc__subtitle" id="tipografia">Tipografía</h3>
+          <p class="text">Lora (<code>--font-display</code>) se usa en títulos; Inter (<code>--font-body</code>), en textos y controles.</p>
+          <div class="system-type">
+            <div><p class="heading system-type__sample" style="font-size: var(--font-size-display)">Naturaleza de Reta</p><code>--font-size-display · 4rem</code></div>
+            <div><p class="heading system-type__sample" style="font-size: var(--font-size-h2)">Ambientes naturales</p><code>--font-size-h2 · 2.5rem</code></div>
+            <div><p class="heading system-type__sample" style="font-size: var(--font-size-h3)">Conocer para preservar</p><code>--font-size-h3 · 1.5rem</code></div>
+            <div><p class="heading system-type__sample" style="font-size: var(--font-size-h4)">Un territorio compartido</p><code>--font-size-h4 · 1.25rem</code></div>
+            <div><p class="heading card__title system-type__sample" style="font-size: var(--font-size-card-title)">Título de tarjeta</p><code>--font-size-card-title · 1.125rem</code></div>
+            <div><p class="text system-type__sample" style="font-size: var(--font-size-body)">Explorá la biodiversidad de Reta.</p><code>--font-size-body · 1rem</code></div>
+            <div><p class="text system-type__sample" style="font-size: var(--font-size-small)">Información complementaria</p><code>--font-size-small · 0.875rem</code></div>
+          </div>
+        </article>
+        <article class="system-doc__group" aria-labelledby="espaciado">
+          <h3 class="heading system-doc__subtitle" id="espaciado">Espaciado</h3>
+          <p class="text">La escala mantiene separaciones coherentes entre elementos, componentes y secciones. También existen valores compartidos para márgenes, grillas y dimensiones.</p>
+          <ul class="system-spacing">
+            <li><code>--spacing-2xs · 0.25rem</code><span style="--sample-space: var(--spacing-2xs)"></span></li>
+            <li><code>--spacing-xs · 0.5rem</code><span style="--sample-space: var(--spacing-xs)"></span></li>
+            <li><code>--spacing-sm · 1rem</code><span style="--sample-space: var(--spacing-sm)"></span></li>
+            <li><code>--spacing-md · 1.5rem</code><span style="--sample-space: var(--spacing-md)"></span></li>
+            <li><code>--spacing-lg · 2.5rem</code><span style="--sample-space: var(--spacing-lg)"></span></li>
+            <li><code>--spacing-xl · 4rem</code><span style="--sample-space: var(--spacing-xl)"></span></li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="system-doc__section" aria-labelledby="componentes">
+        <h2 class="heading system-doc__title" id="componentes">D. Inventario de componentes</h2>
+        <p class="text">La clasificación toma como referencia Atomic Design: los elementos básicos se combinan en componentes y estructuras reutilizables. Los ejemplos muestran clases utilizadas en el sitio.</p>
+        <article class="system-doc__group" aria-labelledby="atomos">
+          <h3 class="heading system-doc__subtitle" id="atomos">Átomos</h3>
+          <p class="text">Elementos básicos: botones <code>.button</code>, <code>.button--primary</code>, <code>.button--light</code>, <code>.button--accent</code> y <code>.button--outline</code>; tipografía <code>.heading</code> y <code>.text</code>; imágenes, enlaces, iconos y navegación con <code>.image</code>, <code>.link</code>, <code>.icon</code> y <code>.nav-item</code>.</p>
+          <div class="system-examples">
+            <a class="button button--primary" href="proyecto.html">Conocé el proyecto <span aria-hidden="true">→</span></a>
+            <a class="link system-examples__link" href="ambientes.html">Explorá los ambientes</a>
+          </div>
+        </article>
+        <article class="system-doc__group" aria-labelledby="moleculas">
+          <h3 class="heading system-doc__subtitle" id="moleculas">Moléculas</h3>
+          <p class="text">Agrupaciones funcionales: la marca <code>.brand</code> y <code>.brand__logo</code>; el contenido de tarjetas <code>.card__content</code>, <code>.card__image</code>, <code>.card__body</code>, <code>.card__title</code> y <code>.card__description</code>; los buscadores <code>.environment-search__field</code>, <code>.environment-search__input</code>, <code>.species-search</code> y <code>.species-search__input</code>; y los conjuntos <code>.environment-destination</code> y <code>.project__actions</code>.</p>
+          <div class="system-examples__card">
+            <div class="card card--environment">
+              <a class="card__link" href="ambiente-albufera.html">
+                <div class="card__content">
+                  <img class="image card__image" src="img/albufera.png" alt="Vista de la albufera y sus orillas" loading="lazy">
+                  <div class="card__body">
+                    <span class="heading card__title">Albúfera</span>
+                    <p class="text card__description">El mar y el río convergen en un ecosistema único.</p>
+                    <span class="text card__detail">Una laguna próxima a la costa, formada por agua salada y dulce, separada del mar por una lengua de arena de playa, es una rareza natural como hay pocas en el planeta.</span>
+                    <span class="card__read-more">Leer más</span>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </article>
+        <article class="system-doc__group" aria-labelledby="organismos">
+          <h3 class="heading system-doc__subtitle" id="organismos">Organismos</h3>
+          <p class="text">Estructuras completas: el encabezado <code>.site-header</code>, <code>.site-nav</code> y <code>.menu-toggle</code>; la portada <code>.hero</code>, <code>.hero__content</code>, <code>.hero__title</code> y <code>.hero__description</code>; las secciones y grillas <code>.section</code>, <code>.environment-grid</code> y <code>.species-grid</code>; y las tarjetas <code>.card--environment</code> y <code>.card--species</code>.</p>
+          <p class="text">También integran el sistema la ficha <code>.species-dialog</code>, <code>.species-dialog__panel</code>, <code>.species-dialog__title</code>, <code>.species-dialog__image</code> y <code>.species-dialog__description</code>; los bloques <code>.editorial-section</code>, <code>.editorial-section__grid</code> y <code>.editorial-section__content</code>; participación con <code>.project</code>, <code>.project__panel</code> y <code>.project__content</code>; y el pie <code>.site-footer</code>, <code>.site-footer__inner</code>, <code>.footer-nav</code> y <code>.footer-social</code>. El encabezado y el pie de esta página son ejemplos en uso.</p>
+          <a class="button button--outline" href="index.html#ambientes">Ver la grilla de ambientes <span aria-hidden="true">→</span></a>
+        </article>
+      </section>
+
+      <section class="system-doc__section" aria-labelledby="tecnicas">
+        <h2 class="heading system-doc__title" id="tecnicas">E. Decisiones técnicas</h2>
+        <article class="system-doc__group">
+          <h3 class="heading system-doc__subtitle">Grilla adaptable</h3>
+          <p class="text">CSS Grid organiza secciones y grillas principales en 12 columnas en escritorio, 8 hasta 900 px y 4 hasta 600 px. Los catálogos y otros componentes usan sus propias distribuciones. Flexbox alinea elementos en la navegación y los botones; las variables compartidas mantienen la consistencia.</p>
+        </article>
+        <article class="system-doc__group">
+          <h3 class="heading system-doc__subtitle">Container Queries</h3>
+          <p class="text">Las tarjetas declaran <code>container-type: inline-size</code>. Hasta 340 px de ancho del contenedor se reducen el padding de <code>.card__body</code> y el tamaño base de <code>.card__title</code>; desde 340 px cambia la proporción de imagen de las tarjetas de ambientes. Algunas variantes tienen reglas de tamaño específicas.</p>
+        </article>
+        <article class="system-doc__group">
+          <h3 class="heading system-doc__subtitle">Fichas e interacciones</h3>
+          <p class="text">Uno de los desafíos fue resolver las fichas de animales y los estados de las tarjetas sin depender exclusivamente de JavaScript. CSS muestra detalles y modifica la presentación con hover o foco visible; cuando el dispositivo no admite hover, muestra los detalles de las tarjetas de forma permanente.</p>
+          <p class="text">En los catálogos de fauna y flora, JavaScript completa y abre el diálogo de la especie seleccionada. Sin JavaScript no funcionan el diálogo ni los buscadores: las tarjetas y sus detalles están en el HTML y pueden mostrarse mediante los estados CSS, pero su disponibilidad depende del dispositivo y la interacción.</p>
+        </article>
+      </section>
+
+      <section class="system-doc__section" aria-labelledby="anexo">
+        <h2 class="heading system-doc__title" id="anexo">F. Anexo — Notas del proceso de trabajo</h2>
+        <article class="system-doc__group">
+          <h3 class="heading system-doc__subtitle">1. Una grilla para distintos dispositivos</h3>
+          <p class="text">La hoja de estilos parte de composiciones para escritorio y las adapta a pantallas menores. En móvil se reorganiza la navegación, se muestran menos tarjetas de especies en Inicio y se contemplan dispositivos sin hover.</p>
+        </article>
+        <article class="system-doc__group">
+          <h3 class="heading system-doc__subtitle">2. Mantener el contenido accesible</h3>
+          <p class="text">La estructura y los enlaces principales están en HTML; sin JavaScript la navegación permanece visible. Los buscadores, el menú colapsable y las fichas ampliadas requieren JavaScript, mientras que los detalles presentes en las tarjetas pueden mostrarse mediante CSS según la interacción y el dispositivo.</p>
+        </article>
+        <article class="system-doc__group">
+          <h3 class="heading system-doc__subtitle">3. Resolver las tarjetas sin perder accesibilidad</h3>
+          <p class="text">Se combinaron cambios visuales de las tarjetas con estados de foco para teclado y una alternativa para dispositivos sin hover. Las Container Queries adaptan parte de su presentación al espacio disponible.</p>
+        </article>
+        <article class="system-doc__group">
+          <h3 class="heading system-doc__subtitle">4. Organizar los contenidos para facilitar su crecimiento</h3>
+          <p class="text">La carpeta <code>contenido/</code> reúne archivos Markdown como referencia editorial, pero no alimenta automáticamente el sitio: los cambios deben sincronizarse con el HTML o los scripts. Una posible mejora futura es generar las páginas a partir de esos archivos, incluso para fichas que aún no tengan fotografía.</p>
+        </article>
+        <article class="system-doc__group">
+          <h3 class="heading system-doc__subtitle">5. Dar espacio a la lectura</h3>
+          <p class="text">Los artículos de ambientes emplean una columna central de ancho limitado para favorecer la lectura; sus imágenes principales comparten esa columna. Las recomendaciones y el pie utilizan contenedores más amplios.</p>
+        </article>
+        <article class="system-doc__group">
+          <h3 class="heading system-doc__subtitle">6. Conectar ambientes y especies</h3>
+          <p class="text">Como posible mejora futura, se podrían vincular automáticamente las especies mencionadas en los artículos con sus fichas de Biodiversidad, para conectar ambos contenidos sin mantener todos los enlaces manualmente.</p>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <a class="brand brand--footer" href="index.html#inicio" aria-label="Naturaleza de Reta, volver al inicio">
+        <img class="brand__logo" src="img/naturaleza-de-reta-logo-verde.svg" alt="" loading="lazy">
+      </a>
+      <nav class="footer-nav" aria-label="Navegación principal del pie de página">
+        <a class="link" href="index.html#inicio">Inicio</a>
+        <a class="link" href="ambientes.html">Ambientes</a>
+        <a class="link" href="biodiversidad.html">Biodiversidad</a>
+      </nav>
+      <nav class="footer-nav" aria-label="Más información">
+        <a class="link" href="conservacion.html">Conservación</a>
+        <a class="link" href="proyecto.html">El proyecto</a>
+        <a class="link" href="sistema.html" aria-current="page">Sistema</a>
+        <a class="link" href="sumate.html">Sumate</a>
+      </nav>
+      <div class="footer-social" aria-label="Redes sociales">
+        <a class="icon" href="https://www.instagram.com/" aria-label="Instagram"><img src="img/icons/instagram-icon.png" alt="" loading="lazy"></a>
+        <a class="icon" href="https://www.facebook.com/" aria-label="Facebook"><img src="img/icons/facebook-icon.png" alt="" loading="lazy"></a>
+        <a class="icon" href="mailto:contacto@naturalezadereta.org" aria-label="Enviar correo"><img src="img/icons/mail-icon.png" alt="" loading="lazy"></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
