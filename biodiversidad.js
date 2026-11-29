@@ -49,17 +49,11 @@ const filterSpecies = () => {
     : `Se muestran ${visibleCount} fichas.`;
 };
 
-const closeSpeciesDialog = (restoreFocus) => {
+const closeSpeciesDialog = () => {
   const trigger = activeCard;
   dialog.close();
   activeCard = null;
-  if (!trigger) return;
-
-  if (restoreFocus) {
-    trigger.focus({ preventScroll: true });
-  } else {
-    trigger.blur();
-  }
+  if (trigger) trigger.focus({ preventScroll: true });
 };
 
 const openSpeciesDialog = (card) => {
@@ -115,13 +109,13 @@ speciesCards.forEach((card) => {
   card.addEventListener("click", () => openSpeciesDialog(card));
 });
 
-closeButton.addEventListener("click", (event) => closeSpeciesDialog(event.detail === 0));
+closeButton.addEventListener("click", closeSpeciesDialog);
 dialog.addEventListener("keydown", (event) => {
   if (event.key === "Escape") {
     event.preventDefault();
-    closeSpeciesDialog(true);
+    closeSpeciesDialog();
   }
 });
 dialog.addEventListener("click", (event) => {
-  if (!dialogPanel.contains(event.target)) closeSpeciesDialog(event.detail === 0);
+  if (!dialogPanel.contains(event.target)) closeSpeciesDialog();
 });
