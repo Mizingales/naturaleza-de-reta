@@ -15,7 +15,6 @@
   --color-overlay-strong: rgb(0 0 0 / 72%);
   --color-overlay-medium: rgb(0 0 0 / 34%);
   --color-overlay-soft: rgb(0 0 0 / 18%);
-  --color-shadow-hover: rgb(38 49 43 / 18%);
   --color-dialog-backdrop: rgb(0 0 0 / 30%);
 
   /* Tipografía */
@@ -55,7 +54,6 @@
   --radius-card: 0.5rem;
   --radius-pill: 999px;
   --shadow-card: 0 2px 5px rgb(38 49 43 / 12%);
-  --shadow-hover: 0 5px 14px var(--color-shadow-hover);
   --shadow-dialog: 0 12px 40px rgb(0 0 0 / 18%);
   --transition-standard: 220ms ease;
 }
@@ -273,6 +271,7 @@ a:focus-visible { outline: 3px solid var(--color-action); outline-offset: 4px; }
 .environment-article__lead, .environment-article__body { font-family: var(--font-body); font-size: var(--font-size-body); font-weight: 400; line-height: 1.65; }
 .environment-article__hero-media { display: grid; gap: var(--spacing-xs); }
 .environment-article__figure { width: 100%; margin: 0; }
+/* Reserva para artículos sin imagen. */
 .environment-article__figure .image, .environment-article__placeholder { width: 100%; aspect-ratio: 1.6 / 1; border-radius: var(--radius-card); }
 .environment-article__placeholder { display: grid; place-items: center; color: var(--color-text); background: var(--color-secondary); }
 .environment-article__caption { font-family: var(--font-body); font-size: var(--font-size-small); line-height: 1.5; }
@@ -319,6 +318,7 @@ a:focus-visible { outline: 3px solid var(--color-action); outline-offset: 4px; }
 .species-card:focus-visible { outline: 3px solid var(--color-action); outline-offset: 3px; }
 .species-card__image { display: grid; place-items: center; overflow: hidden; width: 100%; aspect-ratio: 1.65 / 1; border-radius: var(--radius-card); background: var(--color-support); font-size: var(--font-size-small); }
 .species-card__image .image { width: 100%; height: 100%; object-fit: cover; }
+/* Reserva para tarjetas de especies sin imagen. */
 .species-card__image--placeholder { color: var(--color-text); background: var(--color-secondary); }
 .species-card__name { font-size: var(--font-size-small); font-weight: 600; }
 .species-catalog__empty { padding: var(--spacing-md); background: var(--color-card); border-radius: var(--radius-card); }
@@ -439,6 +439,8 @@ a:focus-visible { outline: 3px solid var(--color-action); outline-offset: 4px; }
 .icon--pdf { cursor: default; }
 .icon:not(.icon--pdf):hover,
 .icon:focus-visible { color: var(--color-text); background: var(--color-secondary); transform: translateY(-1px); }
+.educational-resource .icon:hover img,
+.educational-resource .icon:focus-visible img { filter: brightness(0); }
 .icon[data-tooltip]::after {
   position: absolute;
   bottom: calc(100% + var(--spacing-xs));
@@ -588,7 +590,6 @@ a:focus-visible { outline: 3px solid var(--color-action); outline-offset: 4px; }
   .environment-recommendations { grid-template-columns: repeat(8, minmax(0, 1fr)); }
   .detail-entry, .info-panel { grid-template-columns: repeat(8, minmax(0, 1fr)); gap: var(--spacing-md); }
   .environment-detail__destinations { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .editorial-copy-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .detail-entry__image { grid-column: span 4; }
   .detail-entry__content, .info-panel__content { grid-column: span 4; }
   .detail-entry:nth-child(even) .detail-entry__image { grid-column: 5 / -1; }
@@ -596,7 +597,6 @@ a:focus-visible { outline: 3px solid var(--color-action); outline-offset: 4px; }
   .editorial-section__grid { grid-template-columns: repeat(8, minmax(0, 1fr)); }
   .editorial-section__image { grid-column: span 4; }
   .editorial-section__content { grid-column: span 4; }
-  .project__panel { grid-template-columns: 1fr 2fr; }
   .site-footer__inner { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .footer-social { grid-column: 1 / -1; justify-content: start; }
   .species-catalog__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }

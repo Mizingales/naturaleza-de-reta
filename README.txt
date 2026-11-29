@@ -1,7 +1,7 @@
 # Naturaleza de Reta
 
 Estudiante: Micaela Zingales  
-Proyecto: Sitio web para la difusión y conservación del patrimonio natural de Reta.
+Proyecto: Sitio web para la difusión y conservación del patrimonio natural de Reta y la zona.
 
 ## Descripción
 
